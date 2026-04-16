@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Archive - Kyambogo University</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">KYAMBOGO UNIVERSITY</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="archive.html" class="active">Digital Archive</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="content-section">
+            <h1>Digital Archive - Library Resources</h1>
+            
+            <div class="controls">
+                <input type="text" id="searchBooks" placeholder="Search by title, author, or year..." class="search-box">
+            </div>
+
+            <div class="books-grid" id="booksGrid">
+                <!-- Books will be loaded here dynamically -->
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Kyambogo University. All rights reserved.</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
